@@ -1,0 +1,4 @@
+﻿psutil>=5
+Flask>=3
+scikit-learn>=1
+pywin32>=306; platform_system == "Windows"
